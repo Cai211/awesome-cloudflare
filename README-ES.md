@@ -52,6 +52,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
   - [Túneles](#túneles)
   - [Aceleración](#aceleración)
   - [Compartir archivos](#compartir-archivos)
+  - [Almacenamiento de objetos](#almacenamiento-de-objetos)
   - [Pruebas de velocidad](#pruebas-de-velocidad)
   - [Monitoreo](#monitoreo)
   - [Artículos](#artículos)
@@ -118,6 +119,7 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [TANSHIP Template](https://tanship.app) | Plantilla SaaS de pago con TanStack Start para Cloudflare Workers: Better Auth, Creem/Stripe/PayPal, Drizzle/D1, Resend, Workers AI y rutas en chino e inglés. Pago único con licencia perpetua. | <https://tanship.app> | En mantenimiento |
 | [SaaSy Land](https://github.com/saasyland/saasyland.com) | Kit de inicio SaaS full-stack con TanStack Start (React 19), el código fuente de saasyland.com, en Cloudflare Workers con D1, KV, R2 y Analytics Engine, gestionado con la CLI cf de Cloudflare. Better Auth (correo y contraseña, inicio de sesión con GitHub y Google, doble factor, roles y panel de administración), pagos con Polar como merchant of record, correo con Resend, Drizzle ORM, documentación con Fumadocs, 9 idiomas, pruebas end-to-end con Playwright y 100 % de cobertura de pruebas. Código del sitio bajo MIT (sin el contenido editorial ni las ilustraciones); la CLI que genera proyectos nuevos es de pago. | <https://saasyland.com> | En mantenimiento |
 | [a7S Builder](https://github.com/A7s-AI/a7s-builder) | Kit de inicio SaaS y de productos de IA full-stack, gratuito bajo licencia MIT y nativo para agentes de código, construido con TanStack Start y Cloudflare (Workers con Static Assets, D1, R2, Containers / `@cloudflare/sandbox`, Email Service y Turnstile opcional), gestionado exclusivamente con la CLI oficial `cf` y `cloudflare.config.ts` (sin wrangler). Incluye andamiaje guiado por `start.md`, 10 módulos bajo demanda y vista previa local a $0 sin Docker, autenticación por enlace mágico/contraseña/Google, aislamiento de saldos personales y de equipo, pagos con Waffo Pancake/Dodo Payments/Stripe (suscripciones, paquetes de créditos y pagos únicos), endpoints externos `/api/v1/media/*` y `/mcp`, soporte en 8 idiomas e integración opcional con A7s Analytics. | <https://builder.a7s.ai> | En mantenimiento |
+| [MCP Server Kit](https://github.com/mvoties/mcp-server-kit) | Plantilla de código abierto (MIT) en TypeScript para servidores MCP remotos, basada en el SDK oficial de MCP para TypeScript v2 y Hono: Streamable HTTP (MCP 2026-07-28, compatible con clientes 2025-11-25 / 2025-06-18), servidor de recursos OAuth 2.1 (metadatos RFC 9728, verificación de firma y audiencia de JWT, scopes por herramienta), un mismo código desplegable en Cloudflare Workers (datos de ejemplo en KV) o Node / Docker, y pruebas oficiales de conformidad MCP en CI. |  | En mantenimiento |
 
 ## Enlaces cortos
 
@@ -175,6 +177,13 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [dingding](https://github.com/iiop123/dingding) | Una herramienta de transferencia de archivos basada en Cloudflare Workers, con archivos almacenados en Cloudflare KV. |  | Parece que no se mantiene |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Bóveda en la nube serverless construida alrededor de Telegram y Cloudflare. Soporta R2, S3, Discord, HuggingFace, cargas por webhook, moderación de contenido y dominios personalizados. | | En mantenimiento |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Herramienta de transferencia segura de conocimiento cero. Sin cuenta necesaria, cifrado de extremo a extremo, el servidor no puede descifrar. Soporta modos duales Password / Passkey para compartir de forma segura contraseñas, tokens API, códigos de recuperación, mensajes privados y archivos sensibles. Construido sobre Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | En mantenimiento |
+
+## Almacenamiento de objetos
+
+| Nombre | Características | Dirección en línea | Estado |
+| --- | --- | --- | --- |
+| [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Comparativa completa de proveedores de almacenamiento de objetos compatibles con S3, incluido Cloudflare R2. Cubre precios, trampas y costes de migración. | | En mantenimiento |
+| [Nubbo](https://nubbo.app/) | Toma el control de tu almacenamiento de objetos. Un único espacio de trabajo para todo tu almacenamiento compatible con S3, para ti o para tu equipo. | <https://nubbo.app/> | En mantenimiento |
 
 ## Pruebas de velocidad
 

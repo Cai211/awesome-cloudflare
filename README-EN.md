@@ -52,6 +52,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
   - [Tunnel](#tunnel)
   - [Acceleration](#acceleration)
   - [File Sharing](#file-sharing)
+  - [Object Storage](#object-storage)
   - [Speed Test](#speed-test)
   - [Monitoring](#monitoring)
   - [Articles](#articles)
@@ -100,6 +101,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [edgepost](https://github.com/gyq901545-rgb/edgepost) | Self-hosted mail domain on Cloudflare Workers + D1: catch-all inbound storage, automatic OTP verification-code extraction, HMAC-authenticated webmail, scoped agent tokens, and a remote MCP server for AI agents. | | Maintaining |
 | [flaremail](https://github.com/sakibhasandev/flaremail) | Open-source email for many domains and mailboxes that runs entirely in your own Cloudflare account: mail arrives through Email Routing, is stored in Durable Objects and R2, and goes out through Email Sending. Web inbox, IMAP, POP3 and SMTP for mail apps through a small proxy, and an HTTP API with webhooks. MIT. | | Maintaining |
 | [Ownsend](https://github.com/ownsend-dev/ownsend) | Self-hosted transactional email on Cloudflare Email Service with a Resend-compatible send API: an API key per app, a log of every message, webhooks, templates, inbound routing rules and a suppression list filled from bounces. One Worker with D1, KV, R2 and Queues, all in your own account; MIT-licensed. | <https://ownsend.dev> | Maintaining |
+| [unit-mail](https://github.com/unitwakes/unit-mail) | Receive-only inbox: a Cloudflare Email Worker stores mail for your domain in KV (30 days), with a dependency-free MIME parser that extracts codes and links, a remote MCP server (list/read/wait_for_message, handy for agents waiting on verification mail), a stdlib Python reader and a Deploy to Cloudflare button. MIT. | | Maintaining |
 
 ## Blog
 
@@ -114,6 +116,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [One Stroke Fan](https://github.com/lson-lee/one-stroke) | Multilingual fan site built with Astro and deployed on Cloudflare Pages. Supports 9 languages, 100+ pages, sitemap / hreflang / JSON-LD / llms.txt, and fully static low-cost hosting. | <https://one-stroke.savetimefor.fun> | Maintaining |
 | [HostlessWP](https://github.com/hostlesswp/hostlesswp) | Moves an existing WordPress site to Cloudflare Workers: PHP 8.3 compiled to WebAssembly, MySQL through Hyperdrive and media in R2/S3-compatible storage, keeping the core, theme and plugins. GPL-2.0. | <https://hostlesswp.com/> | Maintaining |
 | [AueXUE](https://github.com/AIOVTUE/AueXUE) | Dynamic blog backed by Cloudflare D1 and R2, with an admin interface for posts, albums, links and page content, plus an Obsidian plugin for publishing and sharing. | <https://aiovtue-blog.pages.dev/> | Maintaining |
+| [Walnut Edge CMS](https://github.com/Meirgoo/walnut-edge-cms-community) | Open-source, edge-native CMS and publishing platform with decoupled themes, modular page assembly, 3-layer datasets, multi-site, i18n, and built-in search. (Replaces WordPress / Ghost) — D1 · R2 · Cron | <https://walnut.meirgoo.com> | Maintaining |
 
 # Scaffolding
 
@@ -126,6 +129,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [DeepSpace](https://github.com/deepdotspace/deepspace) | SDK for real-time collaborative apps on Cloudflare Workers + Durable Objects: auth and roles, live data sync, messaging, file storage and payments, with one-command deploys to app.space. | <https://deep.space> | Maintenance |
 | [SaaSy Land](https://github.com/saasyland/saasyland.com) | Full-stack TanStack Start (React 19) SaaS starter kit, the source of saasyland.com, on Cloudflare Workers with D1, KV, R2 and Analytics Engine, managed with Cloudflare's cf CLI. Better Auth (email and password, GitHub and Google sign-in, two-factor, roles and an admin console), Polar payments as merchant of record, Resend email, Drizzle ORM, Fumadocs docs, 9 languages, Playwright end-to-end tests and 100% test coverage. Website code under MIT (editorial content and artwork excluded); the CLI that generates new projects is paid. | <https://saasyland.com> | Maintaining |
 | [a7S Builder](https://github.com/A7s-AI/a7s-builder) | Free MIT-licensed, agent-native full-stack AI product and SaaS starter built on TanStack Start and Cloudflare (Workers with Static Assets, D1, R2, Containers / `@cloudflare/sandbox`, Email Service, opt-in Turnstile), managed exclusively with the official `cf` CLI and `cloudflare.config.ts` (zero wrangler). Supports wish-driven scaffolding (`start.md`), 10 on-demand modules, and Docker-free $0 local previews, with magic-link/password/Google auth, isolated personal and team credit ledgers, Waffo Pancake/Dodo Payments/Stripe billing (subscriptions, credit packs, one-time unlocks), external `/api/v1/media/*` and `/mcp` endpoints, 8-language i18n, and optional privacy-first A7s Analytics integration. | <https://builder.a7s.ai> | Maintaining |
+| [MCP Server Kit](https://github.com/mvoties/mcp-server-kit) | Open-source (MIT) TypeScript template for remote MCP servers, built on the official MCP TypeScript SDK v2 and Hono: Streamable HTTP (MCP 2026-07-28, compatible with 2025-11-25 / 2025-06-18 clients), OAuth 2.1 resource server (RFC 9728 metadata, JWT signature and audience checks, per-tool scopes), one codebase deployed to Cloudflare Workers (example data in KV) or Node / Docker, official MCP conformance tests in CI. |  | Maintaining |
 
 ## Short Links
 
@@ -191,6 +195,13 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [dingding](https://github.com/iiop123/dingding) |A file transfer tool based on Cloudflare Workers, storing files in Cloudflare KV. |  | Seems unmaintained |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverless cloud vault built around Telegram and Cloudflare. Supports R2, S3, Discord, HuggingFace, webhook uploads, content moderation, custom domains, and larger file extensions. |  | Maintaining |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-knowledge secure sharing tool. No account needed, end-to-end encrypted, server cannot decrypt. Supports Password / Passkey dual modes for securely sharing passwords, API tokens, recovery codes, private messages, and sensitive files. Built on Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Maintaining |
+
+## Object Storage
+
+| Name | Features | Online Address | Status |
+| --- | --- | --- | --- |
+| [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Comprehensive comparison of S3-compatible object storage providers, including Cloudflare R2. Covers pricing, gotchas and migration costs. | | Maintaining |
+| [Nubbo](https://nubbo.app/) | Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team. | <https://nubbo.app/> | Maintaining |
 
 ## Speed Test
 
@@ -361,6 +372,9 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | 100% free-tier AI inference gateway built on Cloudflare Workers + KV (MIT licensed). Speaks OpenAI, Anthropic and MCP (18 tools) across 20+ free providers with automatic quota auto-swap, headroom spreading, Cron canary recovery and coding-agent sync. | <https://thesentientproject.github.io/> | Maintaining |
 |[FreeWebApp](https://freewebapp.pages.dev/)|90+ free online tools in one place: PDF tools, image and video editors, whiteboard, file viewer, developer utilities, converters and generators. No signup, runs in your browser, hosted on Cloudflare Pages.|<https://freewebapp.pages.dev/>|Actively maintained|
 | [order-activation-gate](https://github.com/tianliang1/order-activation-gate) | Sell digital products through fixed-link auto-delivery (one shared link + access code for every buyer): buyers activate with the access code + their own order number, each order binds to a limited number of devices, and paid content is served only after activation. Workers + KV, zero dependencies, free tier friendly. | <https://order-activation-gate-demo.sky-radar.workers.dev/> | Under maintenance |
+| [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | Free, no-signup suite of 16 Japanese tea calculators and daily browser games running on Cloudflare Workers, including a daily 4×4 word-grouping puzzle ([Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)), a 24-hour caffeine decay and bedtime cutoff model ([Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)), a daily Japan prefecture map quiz, and zero-tracking embeddable widgets. | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | Actively maintained |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 15-language health directory and WHO Asia-Pacific clinical calculators platform on Cloudflare Pages and Workers: 60 free client-side clinical calculators (60/60 via MCP), 52 evidence-based health quizzes with public methodology centers, zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`, 12 read-only tools), OpenAPI 3.1 (`/openapi.json`), `/llms.txt`, A2A Agent Card, and 5 installable `SKILL.md` skills (`npx skills add healthvietnam/healthvietnam.com`). Educational reference only, not medical advice. | <https://healthvietnam.com/en/tools> | Maintaining |
+| [Burnside Steps](https://github.com/greenwichsteps/burnside-steps) | Open-source website feedback widget. Visitors drop a pin on a screenshot of the page, and the report becomes a Linear, GitHub, or GitLab issue with the page address, browser, and console messages attached. The relay runs on Cloudflare Workers + KV, so the API token never reaches the browser. AGPL-3.0, free to self-host. | <https://burnsidesteps.com> | Maintaining |
 
 
 ## Tutorials
