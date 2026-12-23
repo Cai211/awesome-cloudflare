@@ -10,16 +10,6 @@ Este repositorio solo incluye herramientas de código abierto basadas en Cloudfl
 
 </div>
 
-## Patrocinio / Sponsors
-
-Apoya el mantenimiento: niveles previstos de **$5/mes para agradecimientos, $25/mes para aparecer en el README y $50+/mes para aparecer en la página de inicio**. Consulta la [guía de patrocinio](./SPONSORS.md#english).
-
-**La inscripción en GitHub Sponsors está pendiente; todavía no se aceptan pagos. Actualmente no hay patrocinadores de pago.** Las ubicaciones de pago se marcarán como patrocinadas. La selección editorial mantiene los criterios de revisión existentes.
-
-<!-- sponsors:start -->
-<!-- sponsors:end -->
-
-
 # [<img src="https://img.techrk1688.eu.org/file/e44951f61086ae4dc9591.png" width="250" align="right" alt="Cloudflare">](https://www.cloudflare.com)
 
 > [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&vCenter=true&multiline=true&random=false&height=80&lines=Proyectos+seleccionados+de;+Cloudflare+para+Internet+guías,;+blogs+y+otros+recursos+listados.)](https://git.io/typing-svg)
@@ -305,6 +295,9 @@ Se invita a contribuir con PR y issues para actualizaciones. Si tienes algún pr
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | Motor agéntico de migración y paridad de comportamiento para trasladar backends existentes a Cloudflare Workers, D1, KV, R2, Queues y Containers demostrando comportamiento equivalente. Sin dependencias de ejecución, con CLI, servidor MCP y Agent Skills. Licencia MIT. | | En mantenimiento |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Asistente autónomo de marketing con IA multiagente desplegado en Cloudflare Pages, Workers y Workers AI. Analiza Meta Ads Library y ejecuta 4 agentes paralelos (Copywriter, Analyst, Strategist, Auditor) en un panel web. Licencia MIT. | <https://main.ads-dashboard-4ce.pages.dev> | En mantenimiento |
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Gateway de inferencia IA 100% gratuito en Cloudflare Workers + KV (licencia MIT), compatible con OpenAI, Anthropic y MCP (18 herramientas) en más de 20 proveedores gratuitos con cambio automático de cuota y recuperación por Cron. | <https://thesentientproject.github.io/> | En mantenimiento |
+| [FreeWeave](https://github.com/xjvmdutl/freeweave) | CLI de código abierto (MIT) que coloca frontend, backend, base de datos, almacenamiento y colas desde un `stack.yaml` en los planes gratuitos de Cloudflare (Workers, D1, R2, Queues, Durable Objects) y otras nubes, los despliega y conecta, y avisa antes de agotar un límite gratuito. `npx freeweave demo` funciona sin cuenta. | <https://xjvmdutl.github.io/freeweave/> | En mantenimiento |
+| [Hatch MCP](https://github.com/wized2/Hatch) | Servidor MCP remoto autoalojado en tu propio Cloudflare Worker con KV: añade herramientas propias (texto o API HTTPS) desde un panel protegido con contraseña, sin volver a desplegar. Incluye notas, lectura de páginas web y herramientas de GitHub. Licencia MIT. |  | En mantenimiento |
+| [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Servidor de memoria MCP de código abierto (MIT) que se ejecuta en tu propia cuenta de Cloudflare, basado en Workers, D1 y Vectorize. Guarda algo una vez y recupéralo en Claude, ChatGPT, Cursor o cualquier cliente MCP. | <https://www.thesecondbrain.dev> | En mantenimiento |
 
 
 ## Tutoriales

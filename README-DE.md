@@ -8,16 +8,6 @@
   ![awesome-cloudflare](./docs/awesome-cloudflare-en.svg)
 </div>
 
-## Sponsoring / Sponsors
-
-Unterstütze die Pflege: geplante Stufen sind **5 USD/Monat für eine Danksagung, 25 USD/Monat für eine Platzierung in der README und ab 50 USD/Monat für eine Platzierung auf der Startseite**. Details im [Sponsoring-Leitfaden](./SPONSORS.md#english).
-
-**Die Einrichtung von GitHub Sponsors steht noch aus; Zahlungen sind noch nicht möglich. Derzeit gibt es keine bezahlten Sponsoren.** Bezahlte Platzierungen werden als gesponsert gekennzeichnet. Die redaktionelle Aufnahme folgt den bisherigen Prüfkriterien.
-
-<!-- sponsors:start -->
-<!-- sponsors:end -->
-
-
 # [<img src="https://img.techrk1688.eu.org/file/e44951f61086ae4dc9591.png" width="250" align="right" alt="Cloudflare">](https://www.cloudflare.com)
 >
 > [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&vCenter=true&multiline=true&random=false&height=80&lines=Ausgew%C3%A4hlte+Internet+Beacon;+Cloudflare+Open-Source-Projekte%3B+Anleitungen%2C+Blogs+und+andere;+Ressourcen+aufgelistet.)](https://git.io/typing-svg)
@@ -276,6 +266,9 @@ Willkommen zu PRs und Issues für Updates. Bei Problemen während der Bereitstel
 | [edge-anything](https://github.com/ridloabelian/edge-anything) | Agentische Migrations- und Verhaltensparitäts-Engine für den Umzug bestehender Backends auf Cloudflare Workers, D1, KV, R2, Queues und Containers mit Nachweis gleicher Funktionalität. Ohne Laufzeitabhängigkeiten, inkl. CLI, MCP-Server und Agent Skills. MIT-Lizenz. | | Wird gewartet |
 | [Ads Autonomous CLI](https://github.com/ridloabelian/ads-autonomous-cli) | Autonomer Multi-Agenten-KI-Marketingassistent auf Cloudflare Pages, Workers und Workers AI. Analysiert die Meta Ads Library mit 4 parallelen KI-Agenten (Copywriter, Analyst, Strategist, Auditor) in einem Web-Dashboard. MIT-Lizenz. | <https://main.ads-dashboard-4ce.pages.dev> | Wird gewartet |
 | [Sentient Gateway](https://github.com/xyro-nyx/sentient/tree/main/gateway) | Kostenloses AI-Inference-Gateway auf Cloudflare Workers + KV (MIT-Lizenz), kompatibel mit OpenAI, Anthropic und MCP (18 Tools) ueber 20+ Free-Tier-Anbieter mit automatischem Quota-Swap, Headroom-Balancing und Cron-Wiederherstellung. | <https://thesentientproject.github.io/> | Wird gewartet |
+| [FreeWeave](https://github.com/xjvmdutl/freeweave) | Open-Source-CLI (MIT), die Frontend, Backend, Datenbank, Speicher und Queues aus einer `stack.yaml` auf die Gratis-Pläne von Cloudflare (Workers, D1, R2, Queues, Durable Objects) und anderer Clouds verteilt, deployt und verbindet und vor dem Erreichen eines Gratis-Limits warnt. `npx freeweave demo` läuft ohne Konto. | <https://xjvmdutl.github.io/freeweave/> | Wird gewartet |
+| [Hatch MCP](https://github.com/wized2/Hatch) | Selbst gehosteter Remote-MCP-Server auf deinem eigenen Cloudflare Worker mit KV: eigene Tools (Text oder HTTPS-API) über eine passwortgeschützte Admin-Seite hinzufügen, ohne neu zu deployen. Mit Notizen, Web-Abruf und GitHub-Tools. MIT-Lizenz. |  | Wird gewartet |
+| [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-Source-MCP-Speicherserver (MIT), der in deinem eigenen Cloudflare-Konto auf Workers, D1 und Vectorize läuft. Einmal speichern und in Claude, ChatGPT, Cursor oder jedem MCP-Client wieder abrufen. | <https://www.thesecondbrain.dev> | Wird gewartet |
 
 
 ## Tutorials

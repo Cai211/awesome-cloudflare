@@ -10,16 +10,6 @@ This repository only includes open source tools based on Cloudflare, to provide 
 
 </div>
 
-## Sponsors
-
-Support ongoing maintenance: planned tiers are **$5/month acknowledgement, $25/month README placement, and $50+/month homepage placement**. See the [sponsorship guide](./SPONSORS.md#english).
-
-**GitHub Sponsors onboarding is pending; payments are not open yet. There are currently no paid sponsors.** Paid placements will be labeled Sponsored. Editorial inclusion follows the existing review criteria.
-
-<!-- sponsors:start -->
-<!-- sponsors:end -->
-
-
 # [<img src="https://img.techrk1688.eu.org/file/e44951f61086ae4dc9591.png" width="250" align="right" alt="Cloudflare">](https://www.cloudflare.com)
 
 > [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&vCenter=true&multiline=true&random=false&height=80&lines=Selected+open+source+projects;+from+Cloudflare+guides,+blogs+and;+other+resources+listed.)](https://git.io/typing-svg)
@@ -163,6 +153,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [FlarePanel](https://github.com/flarepanel-dev/flarepanel) | Open-source, cookie-free web and product analytics (a Cloudflare-native fork of OpenPanel): funnels, retention, session replay, AI crawler tracking, visits from ChatGPT and other AI assistants in their own channel, and an MCP server. Runs on Workers, D1, Durable Objects and R2 with no ClickHouse, Postgres or Redis; deploy it to your own Cloudflare account, or use Docker. AGPL-3.0. | <https://flarepanel.dev/> | Maintaining |
 | [edge-funnel](https://github.com/ridloabelian/edge-funnel) | Serverless first-party content attribution and same-age cohort analytics engine (D+1/D+3/D+7) on Cloudflare Workers + D1 + Cron Triggers. Cookie-free tracking with <10ms smart redirects, <2KB collector script, daily rotating visitor hashes, and revenue attribution webhooks. MIT licensed. | | Maintaining |
 | [HeatmapSEO](https://github.com/BennettBlackCode/heatmapseo) | HeatmapSEO is an open-source local SEO tool for agencies. It runs the same Google Maps search from every point on a grid and maps the business's rank there as a color-coded heatmap. It also audits Google Business Profiles, checks citations and builds white-label client portals. It deploys to your own Cloudflare account (Workers, D1 and Cron) and uses your own DataForSEO key. It needs the Workers Paid plan ($5/mo). It is licensed under AGPL-3.0. | <https://heatmapseo.com> | Maintaining |
+| [clx](https://github.com/investblog/clx) | Open-source (AGPL-3.0) cookieless visit counter and short links. clx installs a Worker into your own Cloudflare account; the counter beacon goes to a path on your own site, and short links run on your own domain with a QR code for each link and rules by country, device and bot category. Reports are at clx.cx, which has a free plan. | <https://clx.cx> | Maintained |
 
 ## Tunnel
 
@@ -195,6 +186,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [dingding](https://github.com/iiop123/dingding) |A file transfer tool based on Cloudflare Workers, storing files in Cloudflare KV. |  | Seems unmaintained |
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverless cloud vault built around Telegram and Cloudflare. Supports R2, S3, Discord, HuggingFace, webhook uploads, content moderation, custom domains, and larger file extensions. |  | Maintaining |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-knowledge secure sharing tool. No account needed, end-to-end encrypted, server cannot decrypt. Supports Password / Passkey dual modes for securely sharing passwords, API tokens, recovery codes, private messages, and sensitive files. Built on Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Maintaining |
+| [Clipboard Share](https://github.com/Kangchanghwan/only_ai_project) | An MIT-licensed browser clipboard for sharing text, screenshots and files across devices. Join a room by QR code or link. Built with Vue 3, Socket.IO and Cloudflare R2. The default file limit is 5 GB. The project states that files are kept for up to about a day. Devices sharing a public IP may join the same sharing space automatically, so check the audience before sharing. | <https://www.clipboardapp.org> | Maintaining |
 
 ## Object Storage
 
@@ -375,6 +367,12 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Prefectures Tea — Japanese Tea Tools & Daily Games](https://www.prefecturestea.com/japanese-tea-tools#daily-games) | Free, no-signup suite of 16 Japanese tea calculators and daily browser games running on Cloudflare Workers, including a daily 4×4 word-grouping puzzle ([Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections)), a 24-hour caffeine decay and bedtime cutoff model ([Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator)), a daily Japan prefecture map quiz, and zero-tracking embeddable widgets. | <https://www.prefecturestea.com/japanese-tea-tools#daily-games> | Actively maintained |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 15-language health directory and WHO Asia-Pacific clinical calculators platform on Cloudflare Pages and Workers: 60 free client-side clinical calculators (60/60 via MCP), 52 evidence-based health quizzes with public methodology centers, zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`, 12 read-only tools), OpenAPI 3.1 (`/openapi.json`), `/llms.txt`, A2A Agent Card, and 5 installable `SKILL.md` skills (`npx skills add healthvietnam/healthvietnam.com`). Educational reference only, not medical advice. | <https://healthvietnam.com/en/tools> | Maintaining |
 | [Burnside Steps](https://github.com/greenwichsteps/burnside-steps) | Open-source website feedback widget. Visitors drop a pin on a screenshot of the page, and the report becomes a Linear, GitHub, or GitLab issue with the page address, browser, and console messages attached. The relay runs on Cloudflare Workers + KV, so the API token never reaches the browser. AGPL-3.0, free to self-host. | <https://burnsidesteps.com> | Maintaining |
+| [contact-relay](https://github.com/investblog/contact-relay) | Open-source (MIT) contact form to Telegram relay on Cloudflare Workers. Routes form submissions from different domains to different Telegram chats, with a honeypot, a time-to-submit check, rate limiting and optional Turnstile. | | Maintained |
+| [Webmaster Tools](https://github.com/investblog/webmaster-tools) | Open-source (MIT) browser extension for bulk Google Search Console work. When it adds sites in bulk, it can verify them with a DNS TXT record that it creates through the Cloudflare API with your API token. It also requests indexing and submits sitemaps in bulk. | <https://webmaster.software> | Maintained |
+| [Nimbus](https://github.com/svviitzerland/nimbus) | Free, open source course that teaches networking, the web, cloud, security and AI from zero through more than 200 interactive lessons that play like a game, in Indonesian and English. A SvelteKit app on Cloudflare Workers with static assets and D1. MIT, no sign up. | <https://nimbus.farhanaulianda.my.id> | Maintaining |
+| [FreeWeave](https://github.com/xjvmdutl/freeweave) | Open-source CLI (MIT) that places a frontend, backend, database, storage and queues from one `stack.yaml` on the free plans of Cloudflare (Workers, D1, R2, Queues, Durable Objects) and other clouds, deploys and wires them, and warns before a free limit runs out. `npx freeweave demo` runs without an account. | <https://xjvmdutl.github.io/freeweave/> | Maintaining |
+| [Hatch MCP](https://github.com/wized2/Hatch) | Self-hosted remote MCP server on your own Cloudflare Worker and KV: add custom tools (text or HTTPS API) from a password-protected admin page without redeploying, with built-in notes, web fetching and GitHub tools. MIT, with a Deploy to Cloudflare button. |  | Maintaining |
+| [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-source (MIT) MCP memory server that runs on your own Cloudflare account, built on Workers, D1 and Vectorize. Store something once and recall it in Claude, ChatGPT, Cursor, or any MCP client. | <https://www.thesecondbrain.dev> | Maintained |
 
 
 ## Tutorials
