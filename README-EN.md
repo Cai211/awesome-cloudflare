@@ -45,6 +45,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
   - [Object Storage](#object-storage)
   - [Speed Test](#speed-test)
   - [Monitoring](#monitoring)
+  - [Developer Tools](#developer-tools)
   - [Articles](#articles)
   - [Others](#others)
   - [Tutorials](#tutorials)
@@ -57,7 +58,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | Name | Features | Online Address | Status |
 | --- | --- | --- |---|
 | [Telegraph-Image-Hosting](https://github.com/missuo/Telegraph-Image-Hosting) |Builds free image hosting using Telegraph.| | No longer maintained |
-| [cf-image-hosting](https://github.com/ifyour/cf-image-hosting) |Host images unlimitedly for free on Telegraph, deployed on Cloudflare. | <https://images.mingming.dev> | Maintaining |
+| [cf-image-hosting](https://github.com/ifyour/cf-image-hosting) |Host images unlimitedly for free on Telegraph, deployed on Cloudflare. | | No longer maintained |
 | [img-mom](https://github.com/beilunyang/img-mom) |Built on Cloudflare Workers runtime, lightweight and completely free to use, supports multiple image hosting services (Telegram/Cloudflare R2/Backblaze B2, more image hosting services are being supported), quick deployment with Wrangler. | | Maintaining |
 | [workers-image-hosting](https://github.com/iiop123/workers-image-hosting) |Image hosting based on Cloudflare Workers data stored in KV. | | Maintaining |
 | [Telegraph-Image](https://github.com/cf-pages/Telegraph-Image) |Free image hosting solution, alternative to Flickr/imgur. Uses Cloudflare Pages and Telegraph. | <https://im.gurl.eu.org/> | Maintaining |
@@ -119,7 +120,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [DeepSpace](https://github.com/deepdotspace/deepspace) | SDK for real-time collaborative apps on Cloudflare Workers + Durable Objects: auth and roles, live data sync, messaging, file storage and payments, with one-command deploys to app.space. | <https://deep.space> | Maintenance |
 | [SaaSy Land](https://github.com/saasyland/saasyland.com) | Full-stack TanStack Start (React 19) SaaS starter kit, the source of saasyland.com, on Cloudflare Workers with D1, KV, R2 and Analytics Engine, managed with Cloudflare's cf CLI. Better Auth (email and password, GitHub and Google sign-in, two-factor, roles and an admin console), Polar payments as merchant of record, Resend email, Drizzle ORM, Fumadocs docs, 9 languages, Playwright end-to-end tests and 100% test coverage. Website code under MIT (editorial content and artwork excluded); the CLI that generates new projects is paid. | <https://saasyland.com> | Maintaining |
 | [a7S Builder](https://github.com/A7s-AI/a7s-builder) | Free MIT-licensed, agent-native full-stack AI product and SaaS starter built on TanStack Start and Cloudflare (Workers with Static Assets, D1, R2, Containers / `@cloudflare/sandbox`, Email Service, opt-in Turnstile), managed exclusively with the official `cf` CLI and `cloudflare.config.ts` (zero wrangler). Supports wish-driven scaffolding (`start.md`), 10 on-demand modules, and Docker-free $0 local previews, with magic-link/password/Google auth, isolated personal and team credit ledgers, Waffo Pancake/Dodo Payments/Stripe billing (subscriptions, credit packs, one-time unlocks), external `/api/v1/media/*` and `/mcp` endpoints, 8-language i18n, and optional privacy-first A7s Analytics integration. | <https://builder.a7s.ai> | Maintaining |
-| [MCP Server Kit](https://github.com/mvoties/mcp-server-kit) | Open-source (MIT) TypeScript template for remote MCP servers, built on the official MCP TypeScript SDK v2 and Hono: Streamable HTTP (MCP 2026-07-28, compatible with 2025-11-25 / 2025-06-18 clients), OAuth 2.1 resource server (RFC 9728 metadata, JWT signature and audience checks, per-tool scopes), one codebase deployed to Cloudflare Workers (example data in KV) or Node / Docker, official MCP conformance tests in CI. |  | Maintaining |
+| [MCP Server Kit](https://github.com/debanhq/mcp-server-kit) | Open-source (MIT) TypeScript template for remote MCP servers, built on the official MCP TypeScript SDK v2 and Hono: Streamable HTTP (MCP 2026-07-28, compatible with 2025-11-25 / 2025-06-18 clients), OAuth 2.1 resource server (RFC 9728 metadata, JWT signature and audience checks, per-tool scopes), one codebase deployed to Cloudflare Workers (example data in KV) or Node / Docker, official MCP conformance tests in CI. |  | Maintaining |
 
 ## Short Links
 
@@ -136,6 +137,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [CloudflareWorker-KV-UrlShort](https://github.com/Ai-Yolo/CloudflareWorker-KV-UrlShort) |A URL shortener created using Cloudflare Worker, supports custom homepage, Menu Short, supports short URLs, text, web page sharing URL. |  | Maintaining|
 | [Sink](https://github.com/ccbikai/Sink) |A Simple / Speedy / Secrue Link Shortener with Analytics, 100% run on Cloudflare.| <https://sink.cool/> |  Maintaining|
 | [short](https://github.com/molikai-work/short) | A project modified based on x-dr/short, adding features like setting short link passwords, managing short links, using Turnstile CAPTCHA, managing blacklisted domains, configuring redirect pages, and using multiple domain names. | [Demo](https://c1n.top/) | Maintained |
+| [Linkrovia](https://github.com/enjoydarts/linkrovia) | Self-hosted URL shortener built on Cloudflare Workers and D1. Tracks clicks and redirects visitors based on device, country or language. | <https://linkrovia.com> | Maintained |
 
 
 ## Website Analysis
@@ -162,6 +164,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Cloudflared-web](https://github.com/WisdomSky/Cloudflared-web) |Cloudflared-web is a Docker image that bundles the Cloudflared CLI and a simple web UI for easily starting/stopping Cloudflare tunnels. |  | Maintaining |
 | [cfzt](https://github.com/casablanque-code/cfzt) | CLI tool that wraps Cloudflare Tunnel, DNS, and Access into single commands for streamlined Zero Trust deployments. Written in Go. | | Maintaining |
 | [cfex-cli](https://github.com/muthuishere/cfex-cli) | CLI to expose local services to the internet via Cloudflare Tunnels on your own domain, in one command — no port forwarding, no static IP. | | Maintaining |
+| [VPN Builder](https://github.com/NikiTea/vpn-builder) | Desktop app for deploying BPB Worker Panel on Cloudflare Pages with KV and Gcore CDN. Requires accounts with both Cloudflare and Gcore. | <https://nikitea.github.io/vpn-builder/> | Maintained |
 
 ## Acceleration
 
@@ -187,13 +190,15 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [K-Vault](https://github.com/katelya77/K-Vault) | Serverless cloud vault built around Telegram and Cloudflare. Supports R2, S3, Discord, HuggingFace, webhook uploads, content moderation, custom domains, and larger file extensions. |  | Maintaining |
 | [ZeroLink](https://github.com/yclgkd/ZeroLink) | Zero-knowledge secure sharing tool. No account needed, end-to-end encrypted, server cannot decrypt. Supports Password / Passkey dual modes for securely sharing passwords, API tokens, recovery codes, private messages, and sensitive files. Built on Cloudflare Workers + Durable Objects + R2. | <https://zerolink.dev> | Maintaining |
 | [Clipboard Share](https://github.com/Kangchanghwan/only_ai_project) | An MIT-licensed browser clipboard for sharing text, screenshots and files across devices. Join a room by QR code or link. Built with Vue 3, Socket.IO and Cloudflare R2. The default file limit is 5 GB. The project states that files are kept for up to about a day. Devices sharing a public IP may join the same sharing space automatically, so check the audience before sharing. | <https://www.clipboardapp.org> | Maintaining |
+| [ClipSync](https://github.com/zlylong/clipsync) | Syncs clipboard text and images and transfers files across Linux, Windows and Android. Cloudflare Workers and Durable Objects relay end-to-end encrypted data. | | Maintained |
 
 ## Object Storage
 
 | Name | Features | Online Address | Status |
 | --- | --- | --- | --- |
 | [awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) | Comprehensive comparison of S3-compatible object storage providers, including Cloudflare R2. Covers pricing, gotchas and migration costs. | | Maintaining |
-| [Nubbo](https://nubbo.app/) | Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team. | <https://nubbo.app/> | Maintaining |
+| [Nubbo](https://nubbo.app/) | Web app for individuals and teams to manage files in Cloudflare R2 and other S3-compatible storage services. | <https://nubbo.app/> | Maintaining |
+| [BucketPilot](https://bucketpilot.io) | Search, back up and migrate buckets across Cloudflare R2, Amazon S3 and Google Cloud Storage. Commercial service with a 14-day free trial. Browsing and downloading files remain free after the trial. No public source code found for the service. | <https://bucketpilot.io> | Maintaining |
 
 ## Speed Test
 
@@ -220,7 +225,20 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [workerfuse](https://github.com/paymog/workerfuse) | Spend fuse that runs on Cloudflare Workers. Every 5 minutes it reads usage from the GraphQL Analytics API and estimates each Worker script's cost at list price. When one script passes its hourly or daily limit, it deploys a stub version of just that script (Durable Object storage is kept) and sends an email alert. Other Workers keep running. Covers Workers, Durable Objects, D1, KV, R2, Queues, Workers AI and more, with an MCP server. MIT open source, self-host it with one click or use the hosted version. | <https://workerfuse.com/> | Maintained |
 | [edge-pulse](https://github.com/ridloabelian/edge-pulse) | 100% free-tier multi-edge server & HTTP uptime monitor built on pure Web Standard APIs with zero runtime dependencies. Deploys identically to Cloudflare Workers + D1 (plus Vercel/Netlify/Deno + Turso or Node 22), featuring 365-day inline rollups, incident timeline, SVG status badges, and webhook alerts. MIT licensed. | | Maintaining |
 | [lastping](https://github.com/unitwakes/lastping) | Dead-man's switch for cron jobs (healthchecks.io-lite): jobs ping a URL, and if a ping is late you get a Slack/Discord/ntfy webhook alert, plus one on recovery. Worker + D1 + Cron Trigger; the first ping creates the check; status page, badge, JSON, one-click deploy. | <https://ping.unitwakes.dev/> | Maintaining |
+| [Loglane](https://github.com/coreplanelabs/loglane) | Observability platform that runs on your own Cloudflare account (Workers, R2 and Analytics Engine). Takes logs, traces and metrics over OpenTelemetry, with alerts, dashboards, error tracking and an MCP server. Open source under the MIT license. | <https://loglane.dev> | Maintaining |
 
+
+## Developer Tools
+
+| Name | Features | Online Address | Status |
+| --- | --- | --- | --- |
+| [Claudius](https://github.com/PMDevSolutions/Claudius) | Embed Claude chat on a website with a script or React component. A Cloudflare Worker keeps the Anthropic API key on the server and uses KV to limit request rates. | <https://claudius-playground.pages.dev> | Maintained |
+| [Reylo](https://github.com/reylosql/reylo) | Import SQL files into TypeScript with inferred parameter and result types. Supports Cloudflare D1 and SQLite in Durable Objects. | <https://reylo.dev/docs/d1> | Maintained |
+| [Elsinore TikTok Shop Alerts](https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts) | MIT-licensed local MCP server and integration templates for reading US TikTok Shop price, promotion and listing changes from the Elsinore API. The author reports that the hosted service uses Cloudflare Workers and D1. | <https://elsinore.app/tiktok-shop-mcp> | Maintained |
+| [t3flare](https://github.com/spiritledsoftware/t3flare) | Unofficial, experimental T3 Code environment for self-hosting coding agents on Cloudflare Workers, Durable Objects and on-demand Containers. MIT-licensed and requires a paid Workers plan. | | Maintained |
+| [legends-cloudflare](https://github.com/avalonreset/legends-cloudflare) | MIT-licensed Cloudflare DNS CLI that exports record snapshots, previews changes to individual records, checks the plan hash before applying changes and reads back the result. | <https://cto-legends.com/modules/legends-cloudflare> | Maintained |
+| [Audio Visualizer Online](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | MIT-licensed browser toolkit for audio waveform analysis and SVG export. The author reports that the online editor uses Cloudflare Pages and R2. The repository covers the toolkit and examples only. | <https://audiovisualizeronline.com/> | Maintained |
+| [sidecart](https://github.com/tao-clstr/sidecart) | MIT-licensed CLI that connects a Shopify store to Whop checkout through Cloudflare Workers. It configures payment webhooks, backs up the theme and supports rollbacks. | | Maintained |
 
 ## Articles
 
@@ -240,6 +258,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Build an RSS Subscription Push System with Cloudflare Worker, Hono, and Telegram Bot API](https://calpa.me/blog/build-rss-subscription-push-system-with-cloudflare-worker-hono-telegram-bot-api/) | A detailed guide on using Cloudflare Worker, Hono framework, and Telegram Bot API to build a serverless system that monitors RSS feeds and pushes updates to Telegram channels. Fully serverless, suitable for individual developers and small teams, supports scheduled tasks and duplicate message prevention. | |Active|
 | [D1 over Postgres for an all-Cloudflare build](https://aiarch.dev/architecture-d1-over-postgres) | Why a production learning platform chose D1 over a managed Postgres — what the decision turned on, the `src/lib/` boundary that keeps the swap a one-file fix, and the single condition that would reverse it. Written from a running Workers + D1 deployment, not from the docs. | <https://aiarch.dev> | Active |
 | [Making a Static Site Agent-Ready on the Cloudflare Workers Free Plan](https://s.conao3.com/blog/2026/bb15df) | How to serve Accept: text/markdown on a Cloudflare Free Plan zone by generating static .md files alongside HTML and routing them with two Transform Rules instead of using Workers request quota. | <https://s.conao3.com> | Active |
+| [Running an email and PDF parser on Cloudflare Workers, D1, R2, and Queues: four lessons that bit me](https://dev.to/vu_danny/running-an-email-and-pdf-parser-on-cloudflare-workers-d1-r2-and-queues-four-lessons-that-bit-me-5dgk) | How MailPeel processes one queue message at a time to limit memory use, caps concurrency per account with D1, tests query plans for index use, protects outbound webhooks and serves static assets. | <https://mailpeel.com> | Active |
 
 ## Others
 
@@ -373,6 +392,19 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [FreeWeave](https://github.com/xjvmdutl/freeweave) | Open-source CLI (MIT) that places a frontend, backend, database, storage and queues from one `stack.yaml` on the free plans of Cloudflare (Workers, D1, R2, Queues, Durable Objects) and other clouds, deploys and wires them, and warns before a free limit runs out. `npx freeweave demo` runs without an account. | <https://xjvmdutl.github.io/freeweave/> | Maintaining |
 | [Hatch MCP](https://github.com/wized2/Hatch) | Self-hosted remote MCP server on your own Cloudflare Worker and KV: add custom tools (text or HTTPS API) from a password-protected admin page without redeploying, with built-in notes, web fetching and GitHub tools. MIT, with a Deploy to Cloudflare button. |  | Maintaining |
 | [Second Brain](https://github.com/rahilp/second-brain-cloudflare) | Open-source (MIT) MCP memory server that runs on your own Cloudflare account, built on Workers, D1 and Vectorize. Store something once and recall it in Claude, ChatGPT, Cursor, or any MCP client. | <https://www.thesecondbrain.dev> | Maintained |
+| [Alook](https://github.com/alookai/alook) | Open-source team chat (Apache-2.0) with channels, direct messages and optional local coding agents. Self-hosting uses Cloudflare Workers, Durable Objects, D1 and R2 and requires a paid Workers plan. | <https://alook.ai> | Maintained |
+| [Gatewall Audit Verify](https://github.com/ModyAssociates/gatewall-audit-verify) | MIT-licensed CLI and ESM library for offline checks of daily NDJSON audit logs written to R2 by Cloudflare Workers. Checks hash chain continuity, timestamp order, tenant IDs and prohibited fields. | <https://gatewall.io> | Maintained |
+| [仙人指路 (website-navigation)](https://github.com/bingoYB/website-navigation) | Open-source (MIT), self-hostable Chinese web directory. The pages and the site submission API run on Cloudflare Workers, with site search, personal favorites, an admin console and dead-link checks. | <https://nav.imbingo.top> | Maintaining |
+| [2FA](https://github.com/wuzf/2fa) | Self-hosted, open-source authenticator (MIT) on Cloudflare Workers and KV. Supports TOTP, HOTP, Steam Guard, browser autofill, offline use and remote backups. | <https://2fa-dev.wzf.workers.dev><br>Demo password: `2fa-Demo.`<br>**Public demo. Do not enter real secrets.** | Maintaining |
+| [PDF Gate](https://github.com/quickbuild-agent/pdf-gate) | Self-hostable PDF API (MIT) that uses pdf-lib on Cloudflare Workers to generate invoices, receipts, quotes and certificates from JSON. The hosted service offers free watermarked previews and charges for PDFs without a watermark. | <https://pdf-gate.quynguyenbac.workers.dev> | Maintaining |
+| [Cookoff Champs](https://github.com/hostedinthebarn/cookoffchamps) | Open-source (MIT) blind voting for family cookoffs: the organizer photographs each dish and prints a QR poster, guests scan it and vote without knowing who cooked what, then the results are revealed from third place to first. Built on Workers, D1, R2 and Turnstile; you can deploy your own copy. | <https://cookoffchamps.com> | Maintained |
+| [Seonix free SEO tools](https://seonix.ai/tools) | 14 free SEO tools built with Next.js and deployed to Cloudflare Workers via OpenNext. Check redirects, sitemaps, structured data and AI crawler access, or generate robots.txt and llms.txt without signing up. No public source code found for the service. | <https://seonix.ai/tools> | Maintaining |
+| [VideoTranslator.org](https://videotranslator.org/) | Video translation and dubbing on Cloudflare Workers, Workers AI, D1 and R2. The free [SRT translator](https://videotranslator.org/tools/srt-translator) handles 50 cues without signing in or 500 per file with a free account. Full video translation uses paid credits or a monthly plan. No public source code found for the service. | <https://videotranslator.org/> | Maintaining |
+| [zero-fee-storefront-kit](https://github.com/chaladshop/zero-fee-storefront-kit) | Toolkit for digital storefronts. The MIT-licensed core includes a Cloudflare Workers example, a D1 schema, a Python CLI and an MCP server for catalog and Stripe webhook validation. Full checkout, signed downloads and email delivery require the paid edition. | <https://www.chaladshop.store> | Maintained |
+| [Paper Generals](https://github.com/hehehai/papergenerals) | Play xiangqi, chess and shogi online. Cloudflare Workers and Durable Objects manage live game rooms. The code uses Apache-2.0. Separate terms apply to the assets. | <https://papergenerals.com> | Maintained |
+| [Shengyu](https://github.com/HuaBofeng/neteasemusic-cloudflare) | Unofficial NetEase Cloud Music web client on Cloudflare Workers with static assets, search and playlist management. Uses a third-party API by default. | <https://music.blueni.dpdns.org/> | Maintained |
+| [FlareTune](https://github.com/arctan303/FlareTune) | Personal music server on Cloudflare Workers. D1 indexes the library, and a private R2 bucket stores audio and cover art. | <https://flaretune.arcinks.com/> | Maintained |
+| [Brave Sync Server](https://github.com/zlylong/brave-sync-server) | Self-hosted Brave browser sync server on Cloudflare Workers. Each sync chain uses its own SQLite-backed Durable Object. | | Maintained |
 
 
 ## Tutorials
