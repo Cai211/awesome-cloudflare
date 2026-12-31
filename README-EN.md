@@ -127,6 +127,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [PayOnceKit / astro-offline-license-starter](https://github.com/LiuZhiXiong/astro-offline-license-starter) | Astro 5 starter for offline-capable web apps on Cloudflare Pages. The MIT-licensed core includes IndexedDB storage and offline license verification. License issuance via Pages Functions, Creem payment webhooks and device management require the paid edition. | <https://kit.xiaomidi.fun> | Maintaining |
 | [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog) | Personal blog (MIT) on Cloudflare Pages and D1 with Markdown posts, themes, a guestbook and translation via Workers AI. | <https://notebook.kz.ci/> | Maintained |
 | [WorkerAI Kit](https://github.com/workerai-kit/workerai-starter) | Free MIT starter for streaming AI chat on Cloudflare Workers + Hono + Workers AI, with optional D1, per-client and global rate limits, and request caps; no build step. An optional paid Pro kit ($99 one-time) adds magic-link auth, Stripe billing, multi-provider AI with per-user quotas and an admin page. | <https://workerai-demo.workerai-kit.workers.dev> | Maintaining |
+| [Edgequill](https://github.com/u-things/edgequill) | Open-source (MIT), agent-first headless CMS on Cloudflare Workers, D1 and R2. Agents and people write drafts, a person approves each one from a signed preview link, and each site keeps its own templates. |  | Maintaining |
 
 ## Short Links
 
@@ -237,6 +238,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [Loglane](https://github.com/coreplanelabs/loglane) | Observability platform that runs on your own Cloudflare account (Workers, R2 and Analytics Engine). Takes logs, traces and metrics over OpenTelemetry, with alerts, dashboards, error tracking and an MCP server. Open source under the MIT license. | <https://loglane.dev> | Maintaining |
 | [Uptime](https://github.com/just-every/run-uptime) | Checks websites and APIs on a schedule using Cloudflare Workers. Choose how many checks in a row must fail to open an incident or pass to close it. MIT license. | [Run locally](https://justevery.com/uptime/#keep-h) | Maintained |
 | [EdgePulse Monitor](https://github.com/bugkerb/edge-pulse-monitor) | HTTP uptime monitor on Cloudflare Workers (MIT). The open-source Lite edition uses Cron Triggers to check one URL every five minutes and log status and latency. | <https://edge-pulse-saas.pages.dev/> | Maintained |
+| [Fyr](https://github.com/stellar-pxl/fyr) | Zero-runtime-dependency HTTP uptime monitor and status page on Cloudflare Workers + D1 (MIT). Configured with a single `monitors.json` to serve one or more custom domains with 90-day uptime and latency history, JSON API, SVG badges, and Slack/Discord/webhook alerts on the free tier. | <https://status.reportbin.dev> | Maintained |
 
 
 ## Developer Tools
@@ -269,6 +271,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [crypto-cloudflare-agent](https://github.com/harbourlark/crypto-cloudflare-agent) | TypeScript market data agent built with the Cloudflare Agents SDK, Workers and Durable Objects (MIT). Retrieves bid and ask prices across exchanges and Hyperliquid order books, with price alerts. | | Maintained |
 | [TxGuard](https://github.com/idioma/txguard) | MCP service on Cloudflare Workers (MIT) that simulates EVM and Solana transactions before signing and flags potential token risks. Some endpoints charge fees. | | Maintained |
 | [SwapRail](https://github.com/idioma/swaprail) | Multi-chain DEX quoting and routing service on Cloudflare Workers (MIT). Provides token prices, swap quotes and transaction parameters over MCP and REST. Some features incur fees. | | Maintained |
+| [IsIPOK CLI](https://github.com/RogueAI2077/isipok) | MIT-licensed Node.js CLI with no runtime dependencies. Reads the public IP, edge location and WARP status from Cloudflare's `cdn-cgi/trace` endpoint and compares ASN, RDAP and PTR data. The companion site runs on Cloudflare Workers. | <https://isipok.com/en> | Maintained |
 
 ## Articles
 
@@ -449,6 +452,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [cloudflare-worker-gmail-resend-enterprise-email](https://cleanclip.cc/zh/developer/cloudflare-worker-gmail-resend-enterprise-email) | Cloudflare + Gmail + Resend: Get a Free Enterprise Email in Ten Minutes with Ease. |  | Updating |
 | [Cloudflare setup and troubleshooting guide (Korean)](https://futureinfra.ai/blog/cloudflare) | Korean-language guide to Cloudflare DNS, proxy and TLS setup, with checks for 520–526 errors and origin connectivity. | <https://futureinfra.ai/blog/cloudflare> | Maintaining |
 | [mcp-server-cloudflare-starter](https://github.com/igtmtakan/mcp-server-cloudflare-starter) | MIT-licensed Remote MCP Server starter template for Cloudflare Workers with constant-time Bearer Auth, Claude Code / Cursor configs, and Cloudflare Workers/D1/R2 edge guides. | <https://knowledge.how/knowledge_tech/m/cloudflare-edge-dev-guide> | Maintaining |
+| [Durable Objects Party Room Pattern](https://gist.github.com/victorjones2027/1be7f9a1f58ebbac0668277c38b3212a) | Reference pattern for real-time turn-based party game rooms using Cloudflare Durable Objects WebSocket Hibernation and SQLite snapshots, covering reconnect race protection, 2-hour alarm TTL cleanup, and masked per-player broadcasts. | <https://imposter.pikugo.com/> | Maintaining |
 
 ## Group
 
